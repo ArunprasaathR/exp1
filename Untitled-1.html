@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My E-Commerce Store</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        header, footer {
+            background-color: #c842f5;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        nav ul {
+            list-style: none;
+            background-color: #200e3a;
+            padding: 10px;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        main {
+            display: flex;
+            padding: 20px;
+        }
+        section {
+            flex: 3;
+        }
+        aside {
+            flex: 1;
+            background-color: #7962a8;
+            padding: 15px;
+            margin-left: 20px;
+        }
+        article {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        table, th, td {
+            border: 1px solid #333;
+        }
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+        figure {
+            text-align: center;
+        }
+        figcaption {
+            font-size: 14px;
+            color: #555;
+        }
+        img {
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Online Shopping Store</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#table">Price List</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<section id="products">
+    <h2>Available Products</h2>
+
+    <!-- Product with Image -->
+    <article>
+        <h3>Wireless Headphones</h3>
+
+        <figure>
+            <img src="images/headphone.jpg" alt="Wireless Headphones">
+            <figcaption>Wireless Headphones with Noise Cancellation</figcaption>
+        </figure>
+
+        <p>Price: ₹2,499</p>
+        <p>High quality sound with noise cancellation.</p>
+    </article>
+
+    <article>
+        <h3>Smart Watch</h3>
+        <p>Price: ₹3,999</p>
+        <p>Fitness tracking with heart rate monitor.</p>
+    </article>
+
+    <!-- Product Table -->
+    <h2 id="table">Product Price Table</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Product Name</th>
+                <th>Category</th>
+                <th>Price (₹)</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Wireless Headphones</td>
+                <td>Electronics</td>
+                <td>2,499</td>
+            </tr>
+            <tr>
+                <td>Smart Watch</td>
+                <td>Wearables</td>
+                <td>3,999</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <th colspan="2">Total Products</th>
+                <th>2</th>
+            </tr>
+        </tfoot>
+    </table>
+
+</section>
+
+<!-- Aside Section -->
+<aside>
+    <h3>Special Offers</h3>
+    <p>🎉 Flat 20% OFF on Electronics</p>
+    <p>🚚 Free Delivery on orders above ₹3,000</p>
+    <p>🔥 Limited Time Deal!</p>
+</aside>
+
+</main>
+
+<footer id="contact">
+    <p>© 2025 Online Shopping Store</p>
+</footer>
+
+</body>
+</html>
